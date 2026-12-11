@@ -1,0 +1,4 @@
+seed.txt
+pass.txt
+deploy_*/
+.vercel/
