@@ -7,7 +7,7 @@ Tamper-proof software supply-chain verification and security attestation protoco
 - **Network:** Gno.land Onyx Testnet (`onyx-1`)
 - **RPC Endpoint:** `https://rpc.onyx.testnets.gno.land:443`
 - **Realm Path:** `gno.land/r/g1nrnw28x53d3hjgug7hv3ehaddncxtj4hcdz52q/onyxforge`
-- **GnoWeb URL:** `https://onyx.testnets.gno.land/r/g1nrnw28x53d3hjgug7hv3ehaddncxtj4hcdz52s/onyxforge`
+- **GnoWeb URL:** `https://onyx.testnets.gno.land/r/g1nrnw28x53d3hjgug7hv3ehaddncxtj4hcdz52q/onyxforge`
 - **Deploy Tx Hashes:** `3WcxMlElSV7LVqRB+M8/RFqwQBUJpE00no3j33miVpo=` (Height `1778633`), `smtrad3D7NIL4J9gUaV0FlMNutqbAGx5kCyVzBDvlzc=` (Height `1778685`)
 
 ## Architecture
