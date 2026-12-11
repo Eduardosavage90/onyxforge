@@ -3,6 +3,7 @@
 Tamper-proof software supply-chain verification and security attestation protocol built on **Gno.land (Onyx Testnet `onyx-1`)** for the **Gnome Tavern Hackathon**.
 
 ## Live Deployment
+- **Live Web App (Vercel):** https://onyxforge.vercel.app
 - **Network:** Gno.land Onyx Testnet (`onyx-1`)
 - **RPC Endpoint:** `https://rpc.onyx.testnets.gno.land:443`
 - **Realm Path:** `gno.land/r/g1nrnw28x53d3hjgug7hv3ehaddncxtj4hcdz52q/onyxforge`
